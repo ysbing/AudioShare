@@ -21,6 +21,34 @@ class AppLocalizationsVi extends AppLocalizations {
   String get noDevices => 'Không tìm thấy thiết bị nào';
 
   @override
+  String get connectGuideSubtitle =>
+      'Bật gỡ lỗi USB để AudioShare nhận ra điện thoại của bạn.';
+
+  @override
+  String get connectGuideStep1Title => 'Mở Tùy chọn nhà phát triển';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'Trên điện thoại, mở Cài đặt → Giới thiệu điện thoại và chạm vào Số hiệu bản 7 lần.';
+
+  @override
+  String get connectGuideStep2Title => 'Bật gỡ lỗi USB';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Quay lại Cài đặt → Tùy chọn nhà phát triển và bật Gỡ lỗi USB.';
+
+  @override
+  String get connectGuideStep3Title => 'Kết nối và cho phép';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Cắm cáp USB, rồi chạm vào Cho phép gỡ lỗi USB trên điện thoại.';
+
+  @override
+  String get connectGuideCheckAgain => 'Kiểm tra lại';
+
+  @override
   String get connect => 'Kết nối';
 
   @override

@@ -21,6 +21,34 @@ class AppLocalizationsAr extends AppLocalizations {
   String get noDevices => 'لم يتم العثور على أي أجهزة';
 
   @override
+  String get connectGuideSubtitle =>
+      'فعّل تصحيح USB ليتمكن AudioShare من العثور على هاتفك.';
+
+  @override
+  String get connectGuideStep1Title => 'افتح خيارات المطوّر';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'على الهاتف، افتح الإعدادات → حول الهاتف، ثم اضغط «رقم البناء» 7 مرات.';
+
+  @override
+  String get connectGuideStep2Title => 'فعّل تصحيح USB';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'عد إلى الإعدادات → خيارات المطوّر، ثم فعّل «تصحيح USB».';
+
+  @override
+  String get connectGuideStep3Title => 'وصّل الهاتف واسمح';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'وصّل كابل USB، ثم اضغط «السماح بتصحيح USB» على الهاتف.';
+
+  @override
+  String get connectGuideCheckAgain => 'إعادة الفحص';
+
+  @override
   String get connect => 'اتصال';
 
   @override

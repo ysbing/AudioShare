@@ -21,6 +21,34 @@ class AppLocalizationsRu extends AppLocalizations {
   String get noDevices => 'Устройства не найдены';
 
   @override
+  String get connectGuideSubtitle =>
+      'Включите отладку по USB, чтобы AudioShare нашёл ваш телефон.';
+
+  @override
+  String get connectGuideStep1Title => 'Откройте параметры разработчика';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'На телефоне откройте Настройки → О телефоне и нажмите «Номер сборки» 7 раз.';
+
+  @override
+  String get connectGuideStep2Title => 'Включите отладку по USB';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Вернитесь в Настройки → Параметры разработчика и включите «Отладка по USB».';
+
+  @override
+  String get connectGuideStep3Title => 'Подключите и разрешите';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Подключите USB-кабель и нажмите «Разрешить отладку по USB» на телефоне.';
+
+  @override
+  String get connectGuideCheckAgain => 'Проверить снова';
+
+  @override
   String get connect => 'Подключить';
 
   @override

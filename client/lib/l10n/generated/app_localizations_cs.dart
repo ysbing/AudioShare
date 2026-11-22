@@ -21,6 +21,34 @@ class AppLocalizationsCs extends AppLocalizations {
   String get noDevices => 'Nenalezena žádná zařízení';
 
   @override
+  String get connectGuideSubtitle =>
+      'Zapněte ladění přes USB, aby AudioShare našel váš telefon.';
+
+  @override
+  String get connectGuideStep1Title => 'Otevřete možnosti vývojáře';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'V telefonu otevřete Nastavení → O telefonu a 7krát klepněte na Číslo sestavení.';
+
+  @override
+  String get connectGuideStep2Title => 'Zapněte ladění přes USB';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Vraťte se do Nastavení → Možnosti vývojáře a zapněte Ladění přes USB.';
+
+  @override
+  String get connectGuideStep3Title => 'Připojte a povolte';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Zapojte kabel USB a na telefonu klepněte na Povolit ladění přes USB.';
+
+  @override
+  String get connectGuideCheckAgain => 'Zkontrolovat znovu';
+
+  @override
   String get connect => 'Připojit';
 
   @override

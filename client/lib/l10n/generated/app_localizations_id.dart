@@ -21,6 +21,34 @@ class AppLocalizationsId extends AppLocalizations {
   String get noDevices => 'Tidak ada perangkat ditemukan';
 
   @override
+  String get connectGuideSubtitle =>
+      'Aktifkan debug USB agar AudioShare dapat menemukan ponsel Anda.';
+
+  @override
+  String get connectGuideStep1Title => 'Buka Opsi Pengembang';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'Di ponsel, buka Setelan → Tentang ponsel lalu ketuk Nomor build 7 kali.';
+
+  @override
+  String get connectGuideStep2Title => 'Aktifkan debug USB';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Kembali ke Setelan → Opsi Pengembang, lalu aktifkan Debug USB.';
+
+  @override
+  String get connectGuideStep3Title => 'Hubungkan dan izinkan';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Colokkan kabel USB, lalu ketuk Izinkan debug USB di ponsel.';
+
+  @override
+  String get connectGuideCheckAgain => 'Periksa lagi';
+
+  @override
   String get connect => 'Hubungkan';
 
   @override

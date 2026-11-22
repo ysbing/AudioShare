@@ -173,6 +173,54 @@ abstract class AppLocalizations {
   /// **'No devices found'**
   String get noDevices;
 
+  /// No description provided for @connectGuideSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on USB debugging so that AudioShare can find your phone.'**
+  String get connectGuideSubtitle;
+
+  /// No description provided for @connectGuideStep1Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Open Developer options'**
+  String get connectGuideStep1Title;
+
+  /// No description provided for @connectGuideStep1Detail.
+  ///
+  /// In en, this message translates to:
+  /// **'On the phone, open Settings → About phone and tap Build number 7 times.'**
+  String get connectGuideStep1Detail;
+
+  /// No description provided for @connectGuideStep2Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on USB debugging'**
+  String get connectGuideStep2Title;
+
+  /// No description provided for @connectGuideStep2Detail.
+  ///
+  /// In en, this message translates to:
+  /// **'Back in Settings → Developer options, switch on USB debugging.'**
+  String get connectGuideStep2Detail;
+
+  /// No description provided for @connectGuideStep3Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect and allow'**
+  String get connectGuideStep3Title;
+
+  /// No description provided for @connectGuideStep3Detail.
+  ///
+  /// In en, this message translates to:
+  /// **'Plug in the USB cable, then tap Allow USB debugging on the phone.'**
+  String get connectGuideStep3Detail;
+
+  /// No description provided for @connectGuideCheckAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Check again'**
+  String get connectGuideCheckAgain;
+
   /// No description provided for @connect.
   ///
   /// In en, this message translates to:

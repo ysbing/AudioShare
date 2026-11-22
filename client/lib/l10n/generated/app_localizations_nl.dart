@@ -21,6 +21,34 @@ class AppLocalizationsNl extends AppLocalizations {
   String get noDevices => 'Geen apparaten gevonden';
 
   @override
+  String get connectGuideSubtitle =>
+      'Schakel USB-foutopsporing in zodat AudioShare je telefoon kan vinden.';
+
+  @override
+  String get connectGuideStep1Title => 'Open de ontwikkelaarsopties';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'Open op de telefoon Instellingen → Over de telefoon en tik 7 keer op Build-nummer.';
+
+  @override
+  String get connectGuideStep2Title => 'Schakel USB-foutopsporing in';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Ga terug naar Instellingen → Ontwikkelaarsopties en schak USB-foutopsporing in.';
+
+  @override
+  String get connectGuideStep3Title => 'Verbinden en toestaan';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Sluit de USB-kabel aan en tik op de telefoon op USB-foutopsporing toestaan.';
+
+  @override
+  String get connectGuideCheckAgain => 'Opnieuw controleren';
+
+  @override
   String get connect => 'Verbinden';
 
   @override

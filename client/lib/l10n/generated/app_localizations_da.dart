@@ -21,6 +21,34 @@ class AppLocalizationsDa extends AppLocalizations {
   String get noDevices => 'Ingen enheder blev fundet';
 
   @override
+  String get connectGuideSubtitle =>
+      'Slå USB-fejlfinding til, så AudioShare kan finde din telefon.';
+
+  @override
+  String get connectGuideStep1Title => 'Åbn udviklerindstillinger';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'På telefonen skal du åbne Indstillinger → Om telefonen og trykke 7 gange på Build-nummer.';
+
+  @override
+  String get connectGuideStep2Title => 'Slå USB-fejlfinding til';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Gå tilbage til Indstillinger → Udviklerindstillinger, og slå USB-fejlfinding til.';
+
+  @override
+  String get connectGuideStep3Title => 'Tilslut og godkend';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Sæt USB-kablet i, og tryk derefter på Tillad USB-fejlfinding på telefonen.';
+
+  @override
+  String get connectGuideCheckAgain => 'Kontrollér igen';
+
+  @override
   String get connect => 'Opret forbindelse';
 
   @override

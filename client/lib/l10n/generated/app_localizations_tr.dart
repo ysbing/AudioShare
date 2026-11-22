@@ -21,6 +21,34 @@ class AppLocalizationsTr extends AppLocalizations {
   String get noDevices => 'Cihaz bulunamadı';
 
   @override
+  String get connectGuideSubtitle =>
+      'Telefonunuzu bulabilmesi için USB hata ayıklamayı açın.';
+
+  @override
+  String get connectGuideStep1Title => 'Geliştirici seçeneklerini aç';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'Telefonda Ayarlar → Telefon hakkında bölümünü açın ve Derleme numarası seçeneğine 7 kez dokunun.';
+
+  @override
+  String get connectGuideStep2Title => 'USB hata ayıklamayı aç';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Ayarlar → Geliştirici seçenekleri bölümüne dönün ve USB hata ayıklamayı açın.';
+
+  @override
+  String get connectGuideStep3Title => 'Bağlan ve izin ver';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'USB kablosunu takın, ardından telefonda USB hata ayıklamaya izin ver seçeneğine dokunun.';
+
+  @override
+  String get connectGuideCheckAgain => 'Yeniden kontrol et';
+
+  @override
   String get connect => 'Bağlan';
 
   @override

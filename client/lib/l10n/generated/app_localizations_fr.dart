@@ -21,6 +21,34 @@ class AppLocalizationsFr extends AppLocalizations {
   String get noDevices => 'Aucun appareil trouvé';
 
   @override
+  String get connectGuideSubtitle =>
+      'Activez le débogage USB pour qu\'AudioShare détecte votre téléphone.';
+
+  @override
+  String get connectGuideStep1Title => 'Ouvrir les options de développement';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'Sur le téléphone, ouvrez Paramètres → À propos du téléphone et appuyez 7 fois sur Numéro de build.';
+
+  @override
+  String get connectGuideStep2Title => 'Activer le débogage USB';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Revenez dans Paramètres → Options de développement et activez Débogage USB.';
+
+  @override
+  String get connectGuideStep3Title => 'Connecter et autoriser';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Branchez le câble USB, puis appuyez sur Autoriser le débogage USB sur le téléphone.';
+
+  @override
+  String get connectGuideCheckAgain => 'Vérifier à nouveau';
+
+  @override
   String get connect => 'Connecter';
 
   @override

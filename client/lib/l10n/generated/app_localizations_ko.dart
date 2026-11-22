@@ -21,6 +21,31 @@ class AppLocalizationsKo extends AppLocalizations {
   String get noDevices => '기기를 찾을 수 없습니다';
 
   @override
+  String get connectGuideSubtitle => 'USB 디버깅을 켜면 AudioShare가 휴대폰을 찾을 수 있습니다.';
+
+  @override
+  String get connectGuideStep1Title => '개발자 옵션 열기';
+
+  @override
+  String get connectGuideStep1Detail => '휴대폰에서 설정 → 휴대폰 정보를 열고 빌드 번호를 7번 탭합니다.';
+
+  @override
+  String get connectGuideStep2Title => 'USB 디버깅 켜기';
+
+  @override
+  String get connectGuideStep2Detail => '설정 → 개발자 옵션으로 돌아가 USB 디버깅을 켭니다.';
+
+  @override
+  String get connectGuideStep3Title => '연결하고 허용하기';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'USB 케이블을 연결한 뒤 휴대폰에서 USB 디버깅 허용을 탭합니다.';
+
+  @override
+  String get connectGuideCheckAgain => '다시 확인';
+
+  @override
   String get connect => '연결';
 
   @override

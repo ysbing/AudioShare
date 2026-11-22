@@ -21,6 +21,34 @@ class AppLocalizationsHi extends AppLocalizations {
   String get noDevices => 'कोई डिवाइस नहीं मिला';
 
   @override
+  String get connectGuideSubtitle =>
+      'USB डीबगिंग चालू करें ताकि AudioShare आपका फ़ोन ढूँढ सके।';
+
+  @override
+  String get connectGuideStep1Title => 'डेवलपर विकल्प खोलें';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'फ़ोन में सेटिंग्स → फ़ोन के बारे में खोलें और बिल्ड नंबर पर 7 बार टैप करें।';
+
+  @override
+  String get connectGuideStep2Title => 'USB डीबगिंग चालू करें';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'सेटिंग्स → डेवलपर विकल्प में लौटें और USB डीबगिंग चालू करें।';
+
+  @override
+  String get connectGuideStep3Title => 'कनेक्ट करें और अनुमति दें';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'USB केबल लगाएँ, फिर फ़ोन पर «USB डीबगिंग की अनुमति दें» पर टैप करें।';
+
+  @override
+  String get connectGuideCheckAgain => 'फिर से जाँचें';
+
+  @override
   String get connect => 'कनेक्ट करें';
 
   @override

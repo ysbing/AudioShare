@@ -21,6 +21,34 @@ class AppLocalizationsFi extends AppLocalizations {
   String get noDevices => 'Laitteita ei löytynyt';
 
   @override
+  String get connectGuideSubtitle =>
+      'Ota USB-virheenjäljitys käyttöön, jotta AudioShare löytää puhelimesi.';
+
+  @override
+  String get connectGuideStep1Title => 'Avaa kehittäjäasetukset';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'Avaa puhelimessa Asetukset → Tietoja puhelimesta ja napauta kohtaa Koontinumero seitsemän kertaa.';
+
+  @override
+  String get connectGuideStep2Title => 'Ota USB-virheenjäljitys käyttöön';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Palaa kohtaan Asetukset → Kehittäjäasetukset ja ota USB-virheenjäljitys käyttöön.';
+
+  @override
+  String get connectGuideStep3Title => 'Kytke ja salli';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Kytke USB-kaapeli ja napauta puhelimessa Salli USB-virheenjäljitys.';
+
+  @override
+  String get connectGuideCheckAgain => 'Tarkista uudelleen';
+
+  @override
   String get connect => 'Yhdistä';
 
   @override

@@ -21,6 +21,34 @@ class AppLocalizationsRo extends AppLocalizations {
   String get noDevices => 'Nu s-a găsit niciun dispozitiv';
 
   @override
+  String get connectGuideSubtitle =>
+      'Activează depanarea USB ca AudioShare să îți găsească telefonul.';
+
+  @override
+  String get connectGuideStep1Title => 'Deschide opțiunile pentru dezvoltatori';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'Pe telefon, deschide Setări → Despre telefon și apasă de 7 ori pe Numărul buildului.';
+
+  @override
+  String get connectGuideStep2Title => 'Activează depanarea USB';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Revino la Setări → Opțiuni pentru dezvoltatori și activează Depanare USB.';
+
+  @override
+  String get connectGuideStep3Title => 'Conectează și permite';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Conectează cablul USB, apoi apasă pe Permite depanarea USB pe telefon.';
+
+  @override
+  String get connectGuideCheckAgain => 'Verifică din nou';
+
+  @override
   String get connect => 'Conectare';
 
   @override

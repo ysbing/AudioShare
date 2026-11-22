@@ -21,6 +21,30 @@ class AppLocalizationsZh extends AppLocalizations {
   String get noDevices => '未找到设备';
 
   @override
+  String get connectGuideSubtitle => '开启 USB 调试，AudioShare 才能找到你的手机。';
+
+  @override
+  String get connectGuideStep1Title => '打开开发者选项';
+
+  @override
+  String get connectGuideStep1Detail => '在手机上打开「设置 → 关于手机」，连续点击「版本号」7 次。';
+
+  @override
+  String get connectGuideStep2Title => '开启 USB 调试';
+
+  @override
+  String get connectGuideStep2Detail => '回到「设置 → 开发者选项」，打开「USB 调试」。';
+
+  @override
+  String get connectGuideStep3Title => '连接并授权';
+
+  @override
+  String get connectGuideStep3Detail => '用数据线连上电脑，手机弹出提示时点「允许 USB 调试」。';
+
+  @override
+  String get connectGuideCheckAgain => '重新检测';
+
+  @override
   String get connect => '连接';
 
   @override
@@ -171,6 +195,30 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get noDevices => '找不到裝置';
+
+  @override
+  String get connectGuideSubtitle => '開啟 USB 偵錯，AudioShare 才能找到你的手機。';
+
+  @override
+  String get connectGuideStep1Title => '開啟開發者選項';
+
+  @override
+  String get connectGuideStep1Detail => '在手機上開啟「設定 → 關於手機」，連續點擊「版本號碼」7 次。';
+
+  @override
+  String get connectGuideStep2Title => '開啟 USB 偵錯';
+
+  @override
+  String get connectGuideStep2Detail => '回到「設定 → 開發者選項」，開啟「USB 偵錯」。';
+
+  @override
+  String get connectGuideStep3Title => '連線並授權';
+
+  @override
+  String get connectGuideStep3Detail => '用資料線連上電腦，手機跳出提示時點「允許 USB 偵錯」。';
+
+  @override
+  String get connectGuideCheckAgain => '重新檢測';
 
   @override
   String get connect => '連線';

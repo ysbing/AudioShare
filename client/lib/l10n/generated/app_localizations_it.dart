@@ -21,6 +21,34 @@ class AppLocalizationsIt extends AppLocalizations {
   String get noDevices => 'Nessun dispositivo trovato';
 
   @override
+  String get connectGuideSubtitle =>
+      'Attiva il debug USB perché AudioShare possa trovare il tuo telefono.';
+
+  @override
+  String get connectGuideStep1Title => 'Apri le opzioni per sviluppatori';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'Sul telefono apri Impostazioni → Informazioni sul telefono e tocca 7 volte Numero build.';
+
+  @override
+  String get connectGuideStep2Title => 'Attiva il debug USB';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Torna a Impostazioni → Opzioni per sviluppatori e attiva Debug USB.';
+
+  @override
+  String get connectGuideStep3Title => 'Connetti e autorizza';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Collega il cavo USB, poi tocca Consenti debug USB sul telefono.';
+
+  @override
+  String get connectGuideCheckAgain => 'Ricontrolla';
+
+  @override
   String get connect => 'Connetti';
 
   @override

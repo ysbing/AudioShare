@@ -84,6 +84,12 @@ class DataSource extends ChangeNotifier {
         Timer.periodic(const Duration(seconds: 3), (_) => _pollDevices());
   }
 
+  /// Polls adb right away instead of waiting for the next scheduled poll.
+  ///
+  /// The connect guide calls this after the user has changed the phone's
+  /// settings, so the device shows up without a delay.
+  Future<void> refreshDevices() => _pollDevices();
+
   int getConnectState(String deviceId) => _connectStateMap[deviceId] ?? 0;
 
   bool getConnectEnable(String deviceId) {

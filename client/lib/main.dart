@@ -14,6 +14,7 @@ import 'utils/prefs.dart';
 import 'utils/size.dart';
 import 'window/window_chrome.dart';
 import 'window/window_configuration.dart';
+import 'widgets/connect_guide.dart';
 
 const _languagePreferenceKey = 'locale';
 
@@ -275,7 +276,14 @@ class _AudioShareHomePageState extends State<AudioShareHomePage>
         width: designSize.width.w,
         height: designSize.height.h,
         child: Column(children: [
-          Expanded(child: _buildContent(l10n)),
+          // The guide and the device list fade into each other, so the
+          // window reacts to a phone turning up instead of snapping.
+          Expanded(
+            child: AnimatedSwitcher(
+              duration: const Duration(milliseconds: 200),
+              child: _buildContent(l10n),
+            ),
+          ),
           _buildCheckBox(l10n)
         ]),
       ),
@@ -287,9 +295,13 @@ class _AudioShareHomePageState extends State<AudioShareHomePage>
       case 0:
         return const Center(child: CircularProgressIndicator());
       case 1:
-        return Center(child: Text(l10n.noDevices));
+        return ConnectGuide(
+          key: const ValueKey('connect-guide'),
+          onCheckAgain: _dataSource.refreshDevices,
+        );
       case 2:
         return ListView.separated(
+          key: const ValueKey('device-list'),
           itemCount: _dataSource.devices.length,
           separatorBuilder: (_, __) => Divider(height: 1.h),
           itemBuilder: (context, index) {

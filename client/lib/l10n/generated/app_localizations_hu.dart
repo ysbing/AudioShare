@@ -21,6 +21,34 @@ class AppLocalizationsHu extends AppLocalizations {
   String get noDevices => 'Nem található eszköz';
 
   @override
+  String get connectGuideSubtitle =>
+      'Kapcsold be az USB-fejlesztői módot, hogy az AudioShare megtalálja a telefonod.';
+
+  @override
+  String get connectGuideStep1Title => 'Fejlesztői beállítások megnyitása';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'A telefonon nyisd meg a Beállítások → A telefon részét, és koppints 7-szer a Buildszámra.';
+
+  @override
+  String get connectGuideStep2Title => 'USB-fejlesztői mód bekapcsolása';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Lépj vissza a Beállítások → Fejlesztői beállítások menübe, és kapcsold be az USB-fejlesztői módot.';
+
+  @override
+  String get connectGuideStep3Title => 'Csatlakoztatás és engedélyezés';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Dugd be az USB-kábelt, majd a telefonon koppints az USB-fejlesztői mód engedélyezésére.';
+
+  @override
+  String get connectGuideCheckAgain => 'Újra ellenőrzés';
+
+  @override
   String get connect => 'Csatlakozás';
 
   @override

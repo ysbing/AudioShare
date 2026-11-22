@@ -21,6 +21,34 @@ class AppLocalizationsUk extends AppLocalizations {
   String get noDevices => 'Пристроїв не знайдено';
 
   @override
+  String get connectGuideSubtitle =>
+      'Увімкніть налагодження USB, щоб AudioShare знайшов ваш телефон.';
+
+  @override
+  String get connectGuideStep1Title => 'Відкрийте параметри розробника';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'На телефоні відкрийте Налаштування → Про телефон і натисніть «Номер збирання» 7 разів.';
+
+  @override
+  String get connectGuideStep2Title => 'Увімкніть налагодження USB';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Поверніться до Налаштування → Параметри розробника й увімкніть «Налагодження USB».';
+
+  @override
+  String get connectGuideStep3Title => 'Підключіть і дозвольте';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Підключіть кабель USB, потім натисніть «Дозволити налагодження USB» на телефоні.';
+
+  @override
+  String get connectGuideCheckAgain => 'Перевірити ще раз';
+
+  @override
   String get connect => 'Підключити';
 
   @override

@@ -21,6 +21,34 @@ class AppLocalizationsTh extends AppLocalizations {
   String get noDevices => 'ไม่พบอุปกรณ์';
 
   @override
+  String get connectGuideSubtitle =>
+      'เปิดการดีบัก USB เพื่อให้ AudioShare ค้นพบโทรศัพท์ของคุณ';
+
+  @override
+  String get connectGuideStep1Title => 'เปิดตัวเลือกสำหรับนักพัฒนา';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'บนโทรศัพท์ เปิด การตั้งค่า → เกี่ยวกับโทรศัพท์ แล้วแตะที่ เลขบิลด์ 7 ครั้ง';
+
+  @override
+  String get connectGuideStep2Title => 'เปิดการดีบัก USB';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'กลับไปที่ การตั้งค่า → ตัวเลือกสำหรับนักพัฒนา แล้วเปิด การดีบัก USB';
+
+  @override
+  String get connectGuideStep3Title => 'เชื่อมต่อและอนุญาต';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'เสียบสาย USB แล้วแตะ อนุญาตการดีบัก USB บนโทรศัพท์';
+
+  @override
+  String get connectGuideCheckAgain => 'ตรวจสอบอีกครั้ง';
+
+  @override
   String get connect => 'เชื่อมต่อ';
 
   @override

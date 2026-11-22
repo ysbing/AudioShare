@@ -21,6 +21,34 @@ class AppLocalizationsHe extends AppLocalizations {
   String get noDevices => 'לא נמצאו מכשירים';
 
   @override
+  String get connectGuideSubtitle =>
+      'הפעילו ניפוי USB כדי ש-AudioShare ימצא את הטלפון שלכם.';
+
+  @override
+  String get connectGuideStep1Title => 'פתחו את אפשרויות המפתח';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'בטלפון, פתחו הגדרות → אודות הטלפון והקישו 7 פעמים על מספר גרסה.';
+
+  @override
+  String get connectGuideStep2Title => 'הפעילו ניפוי USB';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'חזרו להגדרות → אפשרויות מפתח והפעילו ניפוי USB.';
+
+  @override
+  String get connectGuideStep3Title => 'התחברו ואשרו';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'חברו את כבל ה-USB ולאחר מכן הקישו על אפשר לנפוי USB בטלפון.';
+
+  @override
+  String get connectGuideCheckAgain => 'בדיקה חוזרת';
+
+  @override
   String get connect => 'התחברות';
 
   @override

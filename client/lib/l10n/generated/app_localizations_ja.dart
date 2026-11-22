@@ -21,6 +21,30 @@ class AppLocalizationsJa extends AppLocalizations {
   String get noDevices => 'デバイスが見つかりません';
 
   @override
+  String get connectGuideSubtitle => 'USB デバッグを有効にすると、AudioShare が端末を見つけられます。';
+
+  @override
+  String get connectGuideStep1Title => '開発者オプションを開く';
+
+  @override
+  String get connectGuideStep1Detail => '端末で「設定 → 端末情報」を開き、「ビルド番号」を 7 回タップします。';
+
+  @override
+  String get connectGuideStep2Title => 'USB デバッグを有効にする';
+
+  @override
+  String get connectGuideStep2Detail => '「設定 → 開発者オプション」に戻り、「USB デバッグ」をオンにします。';
+
+  @override
+  String get connectGuideStep3Title => '接続して許可する';
+
+  @override
+  String get connectGuideStep3Detail => 'USB ケーブルを接続し、端末の「USB デバッグを許可」をタップします。';
+
+  @override
+  String get connectGuideCheckAgain => '再検出';
+
+  @override
   String get connect => '接続';
 
   @override

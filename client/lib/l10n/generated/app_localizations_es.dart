@@ -21,6 +21,34 @@ class AppLocalizationsEs extends AppLocalizations {
   String get noDevices => 'No se encontraron dispositivos';
 
   @override
+  String get connectGuideSubtitle =>
+      'Activa la depuración USB para que AudioShare pueda encontrar tu teléfono.';
+
+  @override
+  String get connectGuideStep1Title => 'Abre las opciones de desarrollador';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'En el teléfono, abre Ajustes → Acerca del teléfono y toca «Número de compilación» 7 veces.';
+
+  @override
+  String get connectGuideStep2Title => 'Activa la depuración USB';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Vuelve a Ajustes → Opciones de desarrollador y activa la depuración USB.';
+
+  @override
+  String get connectGuideStep3Title => 'Conecta y autoriza';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Conecta el cable USB y toca «Permitir depuración USB» en el teléfono.';
+
+  @override
+  String get connectGuideCheckAgain => 'Volver a comprobar';
+
+  @override
   String get connect => 'Conectar';
 
   @override

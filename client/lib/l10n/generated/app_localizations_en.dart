@@ -21,6 +21,34 @@ class AppLocalizationsEn extends AppLocalizations {
   String get noDevices => 'No devices found';
 
   @override
+  String get connectGuideSubtitle =>
+      'Turn on USB debugging so that AudioShare can find your phone.';
+
+  @override
+  String get connectGuideStep1Title => 'Open Developer options';
+
+  @override
+  String get connectGuideStep1Detail =>
+      'On the phone, open Settings → About phone and tap Build number 7 times.';
+
+  @override
+  String get connectGuideStep2Title => 'Turn on USB debugging';
+
+  @override
+  String get connectGuideStep2Detail =>
+      'Back in Settings → Developer options, switch on USB debugging.';
+
+  @override
+  String get connectGuideStep3Title => 'Connect and allow';
+
+  @override
+  String get connectGuideStep3Detail =>
+      'Plug in the USB cable, then tap Allow USB debugging on the phone.';
+
+  @override
+  String get connectGuideCheckAgain => 'Check again';
+
+  @override
   String get connect => 'Connect';
 
   @override
