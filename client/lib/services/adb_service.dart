@@ -10,6 +10,26 @@ class AdbService {
     _initAdbPath();
   }
 
+  /// Copies [src] to [dest], writing the bytes directly when Windows refuses
+  /// the normal copy because of the source file's EFS encryption.
+  ///
+  /// A packaged (MSIX) build ships its files with the EFS "encrypted"
+  /// attribute. Copying such a file asks Windows to reuse the package's
+  /// encryption key for the destination, which fails with
+  /// ERROR_ENCRYPTION_FAILED (6000) because that key belongs to the package
+  /// identity and not to the signed-in user (issue #9). Writing the bytes
+  /// ourselves produces a plain file instead.
+  void _copyFile(File src, String dest) {
+    try {
+      src.copySync(dest);
+      return;
+    } on FileSystemException catch (e) {
+      if (e.osError?.errorCode != 6000) rethrow;
+    }
+    final bytes = src.readAsBytesSync();
+    File(dest).writeAsBytesSync(bytes, flush: true);
+  }
+
   void _initAdbPath() {
     final sep = Platform.pathSeparator;
     final exeDir = File(Platform.resolvedExecutable).parent.path;
@@ -24,7 +44,7 @@ class AdbService {
         for (final name in ['adb.exe', 'AdbWinApi.dll', 'AdbWinUsbApi.dll']) {
           final src = File('$exeDir$sep$name');
           if (src.existsSync()) {
-            try { src.copySync('$tempDir$sep$name'); } catch (_) {}
+            try { _copyFile(src, '$tempDir$sep$name'); } catch (_) {}
           }
         }
         if (File(tempAdb).existsSync()) {
@@ -193,7 +213,7 @@ class AdbService {
         'ysbing${Platform.pathSeparator}AudioShare';
     Directory(tempDir).createSync(recursive: true);
     final pushPath = '$tempDir${Platform.pathSeparator}server';
-    serverFile.copySync(pushPath);
+    _copyFile(serverFile, pushPath);
     await _execOrThrow(['-s', deviceId, 'push', pushPath, '/data/local/tmp/audioshare']);
   }
 
