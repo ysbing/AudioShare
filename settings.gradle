@@ -1,5 +1,16 @@
+// The Aliyun mirror is much faster than the official repositories from China, but it
+// sometimes answers with a 5xx, and Gradle stops at the first server error instead of
+// trying the next repository. Where the official repositories are reachable they go first
+// and the mirror is only asked for what they do not have: on CI (GitHub Actions sets
+// CI=true). On a developer machine the mirror stays first.
 pluginManagement {
     repositories {
+        def officialFirst = System.getenv("CI") == "true"
+        if (officialFirst) {
+            google()
+            mavenCentral()
+            gradlePluginPortal()
+        }
         maven {
             url = URI.create("https://maven.aliyun.com/repository/central")
         }
@@ -12,14 +23,21 @@ pluginManagement {
         maven {
             url = URI.create("https://maven.aliyun.com/repository/gradle-plugin")
         }
-        google()
-        mavenCentral()
-        gradlePluginPortal()
+        if (!officialFirst) {
+            google()
+            mavenCentral()
+            gradlePluginPortal()
+        }
     }
 }
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
+        def officialFirst = System.getenv("CI") == "true"
+        if (officialFirst) {
+            google()
+            mavenCentral()
+        }
         maven {
             url = URI.create("https://maven.aliyun.com/repository/central")
         }
@@ -32,8 +50,10 @@ dependencyResolutionManagement {
         maven {
             url = URI.create("https://maven.aliyun.com/repository/gradle-plugin")
         }
-        google()
-        mavenCentral()
+        if (!officialFirst) {
+            google()
+            mavenCentral()
+        }
     }
 }
 
