@@ -322,7 +322,11 @@ public class Main {
         // 设备第一次取数之前，还不知道它一次取多少。音轨里存的比它一次取的还少
         // 就会断流，而只有存够了才看得出它取了多少。所以第一次先多填一些，
         // 等设备取过第一次、量出块大小后再降到目标量。
-        final int firstFillFrames = Math.max(targetFrames, minBuffer / frameBytes / 2);
+        // 普通音轨要写满整个缓冲区设备才开始取数：只填一半时播放头一直不动，
+        // 写入线程就再也不写了（小米 96 kHz 实测）。低延迟输出保持原来的量。
+        final int firstFillFrames = Math.max(targetFrames, (chosen instanceof AudioTrackOutput)
+                ? trackBuffer / frameBytes
+                : minBuffer / frameBytes / 2);
 
         // 读取线程结束时会置位，写入线程看到就退出，这样不会在写入途中关掉输出。
         final AtomicBoolean readerDone = new AtomicBoolean(false);
