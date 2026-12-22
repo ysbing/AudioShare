@@ -34,3 +34,9 @@ client/.flutter-plugins-dependencies
 .directory
 *.swp
 *~
+
+# Gradle toolchain cache (machine specific)
+gradle/gradle-daemon-jvm.properties
+
+# Python
+__pycache__/

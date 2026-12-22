@@ -3,6 +3,8 @@ package com.ysbing.audioshare;
 public class Options {
     String socketName;
     String connectCode;
+    /** 服务端包在手机上的路径，低延迟库要从里面解出来。 */
+    String bundlePath;
 
     public static Options parse(String... args) {
         Options options = new Options();
@@ -20,6 +22,9 @@ public class Options {
                     break;
                 case "connectCode":
                     options.connectCode = value;
+                    break;
+                case "bundlePath":
+                    options.bundlePath = value;
                     break;
                 default:
                     break;

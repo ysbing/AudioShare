@@ -219,16 +219,47 @@ class AdbService {
 
   Future<void> launchServer(String deviceId, String socketName) async {
     stopServer();
-    _launchProcess = await Process.start(_adbPath, [
+    // The server of an earlier session is still on the phone when the
+    // client was killed instead of stopped. Every one of them keeps the
+    // audio output of the phone and a connection of adb, and they make
+    // the link to the phone slower and slower. They are killed before
+    // the new server starts.
+    await _killOldServers(deviceId);
+    final serverArgs = <String>[
       '-s', deviceId, 'shell', 'app_process',
       '-Djava.class.path=/data/local/tmp/audioshare',
       '/data/local/tmp',
       'com.ysbing.audioshare.Main',
       'socketName=$socketName',
       'connectCode=$deviceId',
-    ]);
+      // The bundle is on the phone. The low latency library of the phone is
+      // taken out of it, so the phone needs no app installed.
+      'bundlePath=/data/local/tmp/audioshare',
+    ];
+    _launchProcess = await Process.start(_adbPath, serverArgs);
     _launchProcess!.stdout.transform(utf8.decoder).listen((_) {});
     _launchProcess!.stderr.transform(utf8.decoder).listen((_) {});
+  }
+
+  /// Kills the servers that are left on the phone.
+  ///
+  /// The server stops when its connection is gone. A client that was killed
+  /// leaves the adb process it started behind, though, and the connection
+  /// of that process stays open. The server of the old session would then
+  /// keep the audio output of the phone and a connection of adb, and every
+  /// one of them makes the next session slower.
+  ///
+  /// Every server on the phone is killed, also one that belongs to another
+  /// computer: a server that is left behind cannot be told apart from one
+  /// that is still wanted.
+  Future<void> _killOldServers(String deviceId) async {
+    try {
+      await Process.run(_adbPath,
+          ['-s', deviceId, 'shell', 'pkill', '-f', 'audioshare.Main']);
+    } catch (_) {
+      // A phone without pkill keeps the old servers. The audio still
+      // plays, it is only slower.
+    }
   }
 
   void stopServer() {

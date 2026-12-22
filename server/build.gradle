@@ -4,13 +4,19 @@ plugins {
 
 android {
     namespace 'com.ysbing.audioshare'
-    compileSdk 36
+    compileSdk 37
     defaultConfig {
         applicationId "com.ysbing.audioshare"
-        minSdk 23
-        targetSdk 36
+        minSdk 26
+        targetSdk 37
         versionCode 1
         versionName "2.0"
+    }
+    externalNativeBuild {
+        cmake {
+            path file("src/main/cpp/CMakeLists.txt")
+            version "3.22.1"
+        }
     }
     signingConfigs {
         signing {
