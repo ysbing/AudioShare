@@ -1,8 +1,14 @@
 # AudioShare
 
+[![CI](https://github.com/ysbing/AudioShare/actions/workflows/build.yml/badge.svg)](https://github.com/ysbing/AudioShare/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/ysbing/AudioShare)](https://github.com/ysbing/AudioShare/releases)
+[![License: LGPL-3.0-or-later](https://img.shields.io/badge/license-LGPL--3.0--or--later-blue)](LICENSE)
+
 Stream Windows and macOS system audio to Android over ADB.
 
 [English](README.md) | [简体中文](docs/README.zh-CN.md)
+
+![AudioShare finds a phone plugged in over USB and is ready to connect](docs/store-shots/en-01-connect.png)
 
 AudioShare sends Windows or macOS system audio to an Android device through ADB. It works over USB and ADB over Wi-Fi, requires no extra hardware, and plays computer audio through the phone's speaker or headphones.
 
@@ -13,6 +19,14 @@ AudioShare sends Windows or macOS system audio to an Android device through ADB.
 - USB and ADB over Wi-Fi connections through an ADB reverse tunnel.
 - Automatic reconnection to the last used device.
 - Bundled ADB and Android server, with no separate Android app to install.
+
+## Screenshots
+
+| Ready to connect | Streaming |
+| --- | --- |
+| ![AudioShare waiting for a device](docs/store-shots/src/en-connect.png) | ![AudioShare connected and streaming](docs/store-shots/src/en-disconnect.png) |
+
+The window lists the detected device and its Android version. One button starts or stops the stream, the globe icon in the upper-right corner changes the interface language, and the checkbox at the bottom reconnects automatically on the next launch.
 
 ## Quick Start
 

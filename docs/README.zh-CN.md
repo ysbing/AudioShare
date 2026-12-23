@@ -1,8 +1,14 @@
 # AudioShare
 
+[![CI](https://github.com/ysbing/AudioShare/actions/workflows/build.yml/badge.svg)](https://github.com/ysbing/AudioShare/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/ysbing/AudioShare)](https://github.com/ysbing/AudioShare/releases)
+[![License: LGPL-3.0-or-later](https://img.shields.io/badge/license-LGPL--3.0--or--later-blue)](../LICENSE)
+
 [English](../README.md) | [简体中文](README.zh-CN.md)
 
 AudioShare 通过 ADB 将 Windows 或 macOS 的系统音频传输到 Android 设备。它支持 USB 和 ADB over Wi-Fi，无需额外硬件，可通过手机扬声器或耳机播放电脑声音。
+
+![AudioShare 通过 USB 自动识别手机，等待连接](store-shots/zh-01-connect.png)
 
 ## 功能
 
@@ -11,6 +17,14 @@ AudioShare 通过 ADB 将 Windows 或 macOS 的系统音频传输到 Android 设
 - 使用 ADB reverse tunnel 传输，支持 USB 与 ADB over Wi-Fi。
 - 可自动连接上一次使用的设备。
 - 客户端内置 ADB 和 Android 服务端，无需单独安装手机应用。
+
+## 运行截图
+
+| 等待连接 | 正在播放 |
+| --- | --- |
+| ![AudioShare 等待设备连接](store-shots/src/zh-connect.png) | ![AudioShare 已连接并播放](store-shots/src/zh-disconnect.png) |
+
+窗口中列出检测到的设备及其 Android 版本，只需一个按钮即可开始或停止播放；右上角的语言菜单用于切换界面语言，底部的复选框用于设置下次启动时自动连接。
 
 ## 快速开始
 
